@@ -20,7 +20,7 @@ ZenSetter
 
 | 方法名 | 描述 |
 | :----: | :----: |
-| setFailed(String message) | 使配方执行失败(取消事件, 不输出产物), 并发送一条失败消息. |
+| setFailed(String message) | 使配方执行失败(取消事件, 机器不工作), 并发送一条失败消息. |
 
 
 #### onMachineRecipeComplete
