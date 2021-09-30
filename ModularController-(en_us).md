@@ -4,7 +4,7 @@
 
 Import : `import mods.modularcontroller.MachineRecipeStartEvent;`
 
-*This event is cancelabe.*
+*This event is cancelable.*
 
 ZenGetter
 
@@ -20,14 +20,14 @@ ZenSetter
 
 | Method Name | Description |
 | :----: | :----: |
-| setFailed(String message) | Make the recipe execution failed(cancel the event, output nothing), then send a failed message. |
+| setFailed(String message) | Make the recipe execution failed(cancel the event, the machine won't work), then send a failed message. |
 
 
 #### onMachineRecipeComplete
 
 Import : `import mods.modularcontroller.MachineRecipeCompleteEvent;`
 
-*This event is **not** cancelabe.*
+*This event is **not** cancelable.*
 
 ZenGetter
 
