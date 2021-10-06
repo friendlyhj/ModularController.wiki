@@ -1,3 +1,23 @@
+### Controller Customize
+
+Modifications provided to the controller cube itself, see the following example for details:
+
+```json5
+{
+	"registryname": "japanese_barbecue_stall",
+	"localizedname": "Japanese Barbecue Stall",
+	"controller": {
+		"fullBlock": false, // Whether the controller is a full block.
+		"alphaEnabled": true, // Whether alpha are allowed in the controller textures.
+		"name": "japanese_barbecue_stall", // Custom controller registry name (modularcontroller:japanese_barbecue_stall), if multi machines share one name, then they share the same controller.
+		"translationKey": "tile.modularcontroller.japanese_barbecue_stall.name", // Custom controller unlocalize name.
+		"lightValue": 15 // Custom controller block light value
+	},
+	"modifiers": []
+}
+```
+
+
 ### CraftTweaker Events
 
 #### onMachineRecipeStart
