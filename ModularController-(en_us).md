@@ -1,6 +1,6 @@
 ### Controller Customize
 
-Modifications provided to the controller cube itself, see the following example for details:
+Modifications provided to the controller block itself, see the following example for details:
 
 ```json5
 {
