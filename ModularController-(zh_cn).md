@@ -1,3 +1,23 @@
+### 控制器自定义
+
+对控制方块本身提供的修改, 详见下例.
+
+```json5
+{
+	"registryname": "japanese_barbecue_stall",
+	"localizedname": "Japanese Barbecue Stall",
+	"controller": {
+		"fullBlock": false, // 控制器是否为完整方块
+		"alphaEnabled": true, // 控制器材质是否允许半透明
+		"name": "japanese_barbecue_stall", // 自定义控制器注册名 (modularcontroller:japanese_barbecue_stall), 如两个机器的控制器注册名相同, 则两个机器共用一个控制器
+		"translationKey": "tile.modularcontroller.japanese_barbecue_stall.name", // 自定义控制器未本地化名
+		"lightValue": 15 // 自定义控制器方块亮度
+	},
+	"modifiers": []
+}
+```
+
+
 ### CraftTweaker 事件
 
 #### onMachineRecipeStart
