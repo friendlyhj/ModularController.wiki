@@ -214,7 +214,7 @@ ZenSetter
 | :----: | :----: |
 | setFailed(String message) | 使配方执行失败(取消事件, 机器不工作), 并发送一条失败消息. |
 
-### ConditionalRequirement
+## ConditionalRequirement
 
 ConditionalRequirement 允许对个别物品根据条件设置修饰符。
 
