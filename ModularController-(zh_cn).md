@@ -176,7 +176,7 @@ ZenMethod
 
 * `addModifier(String requirementType, RecipeModifierOperationWithAmount modifier);`
 
-额外添加配方修饰符。`requirementType` 参数是目标配方组成部分（物品、流体等）的 ID。你可以用 `/ct requirementTypes` 查看所有配方组成部分的 ID。对于 Start 事件，修饰符将会影响配方输入，Complete 事件则为输出，Tick 事件不可用这个方法。注意该方法与模块化控制器的配方修饰符相同，会影响所有物品输入/输出。若你需要只影响个别物品，见下文的 `ConditionalRequirement`。
+额外添加配方修饰符。`requirementType` 参数是目标配方组成部分类型（物品、流体等）的 ID。你可以用 `/ct requirementTypes` 查看所有配方组成部分类型的 ID。对于 Start 事件，修饰符将会影响配方输入，Complete 事件则为输出，Tick 事件不可用这个方法。注意该方法与模块化控制器的配方修饰符相同，会影响所有相同类型的输入/输出。若你需要只影响个别物品，见下文的 `ConditionalRequirement`。
 
 ### onMachineRecipeStart
 
