@@ -141,7 +141,7 @@ RecipeModifierOperation 定义了 [配方修饰符](https://github.com/HellFireP
 * `import mods.modularcontroller.RecipeModifierOperation;`
 * `import mods.modularcontroller.RecipeModifierOperationWithAmount;`
 
-`RecipeModifierOperation` 是一个枚举，它有以下成员。
+`RecipeModifierOperation` 是一个枚举类，它有以下成员。
 
 ```zenscript
 RecipeModifierOperation.addition();
@@ -154,7 +154,7 @@ RecipeModifierOperation.multiplierChance();
 
 ### MachineRecipeBaseEvent
 
-是下文的三个事件的基类。下文的事件可以使用该类的所有方法。
+MachineRecipeBaseEvent 是下文的三个事件的基类。下文的事件可以使用该类的所有方法。
 
 导包：`import mods.modularcontroller.MachineRecipeBaseEvent;`
 
@@ -172,7 +172,7 @@ ZenMethod
 
 * `IBlockPos getOffsetByFacing(int x, int y, int z);`
 
-根据机器的朝向、坐标，将相对坐标转换为绝对坐标。如机器定义 json 将物品输入仓的位置设置为 `(2, 2, 2)`，则能用 `event.getOffsetByFacing(2, 2, 2);` 获取世界内物品输入仓的坐标。
+根据机器的朝向、坐标，将相对坐标转换为绝对坐标。如机器定义 JSON 将物品输入仓的位置设置为 `(2, 2, 2)`，则能用 `event.getOffsetByFacing(2, 2, 2);` 获取世界内物品输入仓的坐标。
 
 * `addModifier(String requirementType, RecipeModifierOperationWithAmount modifier);`
 
@@ -232,7 +232,7 @@ ConditionalRequirement 允许对个别物品根据条件设置修饰符。
 import mods.modularmachinery.RecipeBuilder;
 import mods.modularcontroller.RecipeModifierOperation;
 
-RecipeBuilder.newBuilder("test001", "iron_centrifuge", 300)
+RecipeBuilder.newBuilder("barbecue", "japanese_barbecue_stall", 300)
     .addItemInput(<minecraft:apple>)
     .addItemOutput(<minecraft:dirt>)
     .addEnergyPerTickInput(20)
