@@ -172,7 +172,7 @@ ZenMethod
 
 * `IBlockPos getOffsetByFacing(int x, int y, int z);`
 
-Converts relative coordinates to absolute coordinates based on the machine's orientation and coordinates. If the machine defines JSON to set the position of item input hatch to `(2, 2, 2)`, you can use `event.getOffsetByFacing(2, 2, 2);` to get the position of item input hatch in the world.
+Converts relative coordinates to absolute coordinates based on the machine's orientation and coordinates. If the machine defined by JSON to set the position of item input hatch to `(2, 2, 2)`, you can use `event.getOffsetByFacing(2, 2, 2);` to get the position of item input hatch in the world.
 
 * `addModifier(String requirementType, RecipeModifierOperationWithAmount modifier);`
 
