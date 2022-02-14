@@ -231,8 +231,6 @@ ConditionalRequirement 允许对个别物品根据条件设置修饰符。
 ```zenscript
 import mods.modularmachinery.RecipeBuilder;
 import mods.modularcontroller.RecipeModifierOperation;
-import mods.modularcontroller.RecipeModifierOperationWithAmount;
-import mods.modularcontroller.MachineRecipeCompleteEvent;
 
 RecipeBuilder.newBuilder("test001", "iron_centrifuge", 300)
     .addItemInput(<minecraft:apple>)
