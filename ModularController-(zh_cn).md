@@ -226,6 +226,8 @@ ConditionalRequirement 允许对个别物品根据条件设置修饰符。
 * `requirementSupplier`: 以 `RecipePrimer` 为参数，无返回值的函数。通过调用函数传入的 `RecipePrimer` 的方法，来指定将会受到条件影响的部分。你只能添加一个输入/输出，多余的将被忽略。
 * `IRecipeModifierFunction`: 以 `RecipeProcessingContext` 为参数，返回 `RecipeModifierOperationWithAmount` 的函数。用于指定条件的具体逻辑，将会应用怎样的修饰符。这个函数在检查输入是否足够、输出是否能装进输出仓、消耗输入仓材料、填入输出仓材料时均会调用，所以你不应该在这个函数进行随机数操作！
 
+`RecipeProcessingContext` 除了没有 `addModifier` 方法外，其他与 `MachineRecipeBaseEvent` 相同。
+
 ```zenscript
 import mods.modularmachinery.RecipeBuilder;
 import mods.modularcontroller.RecipeModifierOperation;
