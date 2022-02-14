@@ -180,7 +180,7 @@ Add additional recipe modifiers. The `requirementType` parameter is the ID of th
 
 ### onMachineRecipeStart
 
-Triggered when the machine finishes executing the recipe.
+Triggered when the machine starts executing the recipe.
 
 Import: `import mods.modularcontroller.MachineRecipeStartEvent;`
 
