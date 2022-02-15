@@ -172,11 +172,11 @@ ZenMethod
 
 * `IBlockPos getOffsetByFacing(int x, int y, int z);`
 
-Converts relative coordinates to absolute coordinates based on the machine's orientation and coordinates. If the machine defined by JSON to set the position of item input hatch to `(2, 2, 2)`, you can use `event.getOffsetByFacing(2, 2, 2);` to get the position of item input hatch in the world.
+Converts relative coordinates to absolute coordinates based on the machine's orientation and coordinates. If the machine definition JSON sets the position of item input hatch to `(2, 2, 2)`, you can use `event.getOffsetByFacing(2, 2, 2);` to get the position of item input hatch in the world.
 
 * `addModifier(String requirementType, RecipeModifierOperationWithAmount modifier);`
 
-Add additional recipe modifiers. The `requirementType` parameter is the ID of the target recipe component type (item, fluid, etc.) You can use the `/ct requirementTypes` command to see the IDs of all recipe component types. for Start events, the modifier will affect the recipe input, for Complete events it is the output. This method is not available for Tick events. Note that this method is the same as the modular controller's recipe modifier and will affect all inputs/outputs of the same type. If you need to affect only individual items, see `ConditionalRequirement` below.
+Add extra recipe modifiers. The `requirementType` parameter is the ID of the target recipe component type (item, fluid, etc.) You can use the `/ct requirementTypes` command to see the IDs of all recipe component types. for Start events, the modifier will affect the recipe input, for Complete events it is the output. This method is not available for Tick events. Note that this method is the same as the modular controller's recipe modifier and will affect all inputs/outputs of the same type. If you need to affect only individual items, see `ConditionalRequirement` below.
 
 ### onMachineRecipeStart
 
@@ -224,7 +224,7 @@ Use the `addConditionalRequirement` method of `RecipePrimer` when adding a recip
 
 * `description`: Description of the item. It will be displayed in the tooltip of the corresponding item in the JEI display recipe. You can fill in the lang key directly.
 * `requirementSupplier`: function with `RecipePrimer` as argument and no return value. Specify the part that will be affected by the condition by calling the method of the `RecipePrimer` passed to the function. You can only add one input/output, the extra ones will be ignored.
-* `IRecipeModifierFunction`: Function that returns `RecipeModifierOperationWithAmount` with `RecipeProcessingContext` as argument. Used to specify the specific logic of the condition, what modifier will be applied. This function is called when checking if the input is sufficient, if the output will fit in the output hatch, when consuming the input bin material, and when filling the output hatch with ingredients, so you shouldn't do random number operations in this function!
+* `IRecipeModifierFunction`: Function that returns `RecipeModifierOperationWithAmount` with `RecipeProcessingContext` as argument. Used to specify the specific logic of the condition, what modifier will be applied. This function is called when checking if the input is sufficient, if the output will fit in the output hatch, when consuming the input hatch material, and when filling the output hatch with ingredients, so you shouldn't do random number operations in this function!
 
 `RecipeProcessingContext` is the same as `MachineRecipeBaseEvent` except there is no `addModifier` method.
 
